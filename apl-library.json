@@ -1,20 +1,20 @@
 {
-  "name": "rebill",
-  "package": "rebill",
-  "version": "1.0.0",
-  "title": "مكتبة rebill — مكتبة rebill للغة APL للغة APL",
-  "description": "مكتبة rebill للغة APL. كلمات عربية للغة APL تلف حزمة rebill.",
-  "entry": "rebill_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rebill"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rebill"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rebill"
+ "name": "rebill",
+ "package": "rebill",
+ "version": "1.0.0",
+ "title": "مكتبة rebill للغة APL",
+ "description": "مكتبة rebill للغة APL. كلمات عربية للغة APL تلف حزمة rebill.",
+ "entry": "rebill_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rebill"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rebill"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rebill"
 }
