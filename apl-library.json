@@ -3,7 +3,7 @@
  "package": "rebill",
  "version": "1.0.0",
  "title": "مكتبة rebill للغة APL",
- "description": "مكتبة rebill للغة APL. كلمات عربية للغة APL تلف حزمة rebill.",
+ "description": "حساب تكلفة جلسات الوكلاء بدقة بأسماء عربية: التسعير والتصدير.",
  "entry": "rebill_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
